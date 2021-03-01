@@ -6,8 +6,8 @@ TBD.
 ## Features 
 * [Personnel Management](https://github.com/Cath-Strategic-Tech/Chan2/wiki/Personnel-Management)
 * [Assignments](https://github.com/Cath-Strategic-Tech/Chan2/wiki/Assignments)
-* [Immigration] (https://github.com/Cath-Strategic-Tech/Chan2/wiki/Immigration)
-* Entrustments
+* [Immigration](https://github.com/Cath-Strategic-Tech/Chan2/wiki/Immigration)
+* [Entrustments]()
 
 ## Contact Types
 * Priests
