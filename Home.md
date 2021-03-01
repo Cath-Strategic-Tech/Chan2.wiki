@@ -8,6 +8,7 @@ TBD.
 * [Assignments](https://github.com/Cath-Strategic-Tech/Chan2/wiki/Assignments)
 * [Immigration](https://github.com/Cath-Strategic-Tech/Chan2/wiki/Immigration)
 * [Entrustments]()
+* [Rome Reports]()
 
 ## Contact Types
 * Priests
