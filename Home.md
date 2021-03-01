@@ -1,6 +1,6 @@
 Hello! Use the included documentation to learn how to setup, use and customize Chancery Office app.
 
-## Chancery App overview
+## Roman Catholic Chancery App overview
 TBD. 
 
 ## Features 
