@@ -1,7 +1,4 @@
 
-## Outline
-
-
 ## Main Features of the Chancery app
 * Personnel Management
 * Assignments management
