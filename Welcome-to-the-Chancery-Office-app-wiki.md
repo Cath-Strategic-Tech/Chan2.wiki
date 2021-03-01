@@ -5,7 +5,7 @@ Hello! Use the included documentation to learn how to setup, use and customize C
 
 
 ## Main Features of the Chancery app
-* Personnel Management
+* [Personnel Management](https://github.com/Cath-Strategic-Tech/Chan2/wiki/Personnel-Management)
 * Assignments
 * Immigration statuses
 * Entrustments
