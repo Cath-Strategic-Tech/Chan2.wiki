@@ -2,8 +2,15 @@
 ## Outline
 
 * Main Features
+  * Assignments management
+    * Parishes & ministries
+    * Committees
+  * Immigration status management
+
 * Contact Types
   * Priests
+  * Deacons
+  * Religious
 
 ## Deployment Instructions
 
