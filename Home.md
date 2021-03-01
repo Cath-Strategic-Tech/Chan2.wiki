@@ -1,10 +1,9 @@
 Hello! Use the included documentation to learn how to setup, use and customize Chancery Office app.
 
 ## Chancery App overview
+TBD. 
 
-
-
-## Main Features of the Chancery app
+## Features 
 * [Personnel Management](https://github.com/Cath-Strategic-Tech/Chan2/wiki/Personnel-Management)
 * Assignments
 * Immigration statuses
