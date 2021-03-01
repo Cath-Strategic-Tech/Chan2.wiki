@@ -10,11 +10,6 @@ TBD.
 * [Entrustments]()
 * [Rome Reports]()
 
-## Contact Types
-* Priests
-* Deacons
-* Religious
-
 ## Configuration
 1. Follow these steps to prepare your org for the Chancery package (URL TBD) 
 1. Deploy the managed package (URL TBD)
