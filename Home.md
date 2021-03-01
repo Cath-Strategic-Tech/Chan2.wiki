@@ -2,16 +2,15 @@
 ## Outline
 
 
-## Main Features
-  * Assignments management
-    * Parishes & ministries
-    * Committees
-  * Immigration status management
+## Main Features of the Chancery app
+* Personnel Management
+* Assignments management
+* Immigration status management
 
 ## Contact Types
-  * Priests
-  * Deacons
-  * Religious
+* Priests
+* Deacons
+* Religious
 
 ## Deployment Instructions
 
