@@ -1,4 +1,10 @@
 
+## Outline
+
+* Main Features
+* Contact Types
+  * Priests
+
 ## Deployment Instructions
 
 1. Follow these steps to prepare your org for the Chancery package (URL TBD) 
