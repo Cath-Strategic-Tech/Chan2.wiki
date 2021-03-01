@@ -5,7 +5,7 @@ TBD.
 
 ## Features 
 * [Personnel Management](https://github.com/Cath-Strategic-Tech/Chan2/wiki/Personnel-Management)
-* Assignments
+* [Assignments](https://github.com/Cath-Strategic-Tech/Chan2/wiki/Assignments)
 * Immigration statuses
 * Entrustments
 
