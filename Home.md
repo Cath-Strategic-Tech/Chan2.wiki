@@ -1,7 +1,5 @@
-Welcome to the Chan2 wiki!
 
-
-Deployment Instructions
+## Deployment Instructions
 
 1. Follow these steps to prepare your org for the Chancery package (URL TBD) 
 1. Deploy the managed package (URL TBD)
