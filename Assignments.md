@@ -1,5 +1,3 @@
-# Assignments
-
 ## What is an Assignment? 
 
 An 'Assignment' in Salesforce is any role/responsibility given to a person that the Chancery office needs to keep track of. This role/responsibility would always be in relation to an Account, Committee, or a Ministry.
